@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Lab_2.6/Lab_2.6.vcxproj" />
+  <Project Path="Vector3DTests/Vector3DTests.vcxproj" />
+</Solution>
